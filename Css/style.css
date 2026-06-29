@@ -1,0 +1,362 @@
+/* Start Global Styling */
+
+body {
+    font-family: "Days One"
+}
+
+:root {
+    --main-color: #7C2D12
+}
+
+.main-color {
+    color: var(--main-color);
+}
+
+.background-gradient {
+    background-image: linear-gradient(to right, #FFF8EF, #FFFEFC);
+}
+
+
+.color-gradient {
+    background: linear-gradient(to right, #e5550c, #c2410c);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.h1-gradient {
+    background: linear-gradient(to right, #7d2d12, #e5550c, #c2410c);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.brown {
+    color: #7C2D12;
+}
+
+
+
+/* End Global Styling */
+
+
+/* Start nav */
+.navbar {
+    padding: 18px 0;
+}
+
+.navbar-nav {
+    gap: 15px;
+}
+
+.navbar svg {
+    height: 40px;
+    margin-right: 10px;
+    background: linear-gradient(to right, #e5550c, #c2410c);
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.get-started-btn {
+    background: linear-gradient(to right, #e5550c, #c2410c);
+    color: white;
+    border-radius: 24px;
+    padding: 12px 32px;
+    font-weight: 600;
+    border: none;
+}
+
+
+/* End nav */
+
+
+/* Start Hero */
+.hero {
+    min-height: 95vh;
+}
+
+.hero-container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 3rem;
+}
+
+.hero h1 {
+    line-height: 1.3;
+
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.transforming {
+    background-color: #FCEADC;
+    border-radius: 24px;
+    margin-bottom: 24px;
+    gap: 12px;
+
+}
+
+.transforming i {
+    width: 12px;
+    height: 12px;
+    color: #EA580C;
+}
+
+.hero-button {
+    padding: 15px 25px;
+    border-radius: 28px;
+}
+
+.start {
+    color: white;
+    background-image: linear-gradient(to right, #e5550c, #c2410c);
+    border: none;
+}
+
+.demo {
+    background-color: white;
+    border: 2px solid #D4D8DE;
+    color: #394253;
+}
+
+
+.photo1-svg,
+.photo2-svg {
+
+    margin-right: 10px;
+    background: linear-gradient(to right, #e5550c, #c2410c);
+    color: white;
+
+    border-radius: 12px;
+}
+
+
+.photo1-svg {
+    top: -16px;
+    right: -20px;
+    height: 85px;
+    padding: 30px;
+}
+
+.photo2-svg {
+    bottom: -10px;
+    left: -10px;
+    height: 70px;
+    padding: 25px;
+}
+
+.image-card {
+    background-color: white;
+    position: relative;
+    z-index: 1;
+    border-radius: 20px;
+    padding: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .1);
+}
+
+
+.rotated-bg {
+    background-color: #F8D9C9;
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    transform: rotate(4deg);
+    z-index: 0;
+}
+
+
+.card-wrapper {
+    position: relative;
+    width: 500px;
+    max-width: 100%;
+}
+
+/* End Hero */
+
+
+
+
+
+/* Start Services  */
+
+.services {
+    padding: 96px 0;
+}
+
+.services-container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 3rem;
+}
+
+.services>.services-container>.d-flex>p {
+    max-width: 650px;
+}
+
+.services h2 {
+    line-height: 1.3;
+
+}
+
+.service-card {
+    border: 1px solid #F3F4F6;
+    padding: 32px;
+    max-height: 360px;
+}
+
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #e5550c, #c2410c);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+
+}
+
+.learn-more {
+    gap: 8px;
+}
+
+/* End Services  */
+
+
+/* Start Technology */
+
+
+
+.nav-tabs {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-tabs .nav-link {
+    color: #555;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 12px 24px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 0;
+}
+
+
+
+
+.tech-card {
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+}
+
+
+.tc-blue {
+    background: #E5F0FE;
+}
+
+.tc-green {
+    background: #F0FDF4;
+}
+
+.tc-gray {
+    background: #F3F4F6;
+}
+
+.tc-orange {
+    background: #FFF7ED;
+}
+
+.tc-cyan {
+    background: #F0F9FF;
+}
+
+.tc-purple {
+    background: #F5F3FF;
+}
+
+.tc-red {
+    background: #FFF1F2;
+}
+
+.tc-white {
+    background: #FAFAFA;
+}
+
+
+.tech-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: white;
+}
+
+
+.ti-blue {
+    background: #3B82F6;
+}
+
+.ti-green {
+    background: #22C55E;
+}
+
+.ti-black {
+    background: #000000;
+}
+
+.ti-orange {
+    background: #F97316;
+}
+
+.ti-cyan {
+    background: #06B6D4;
+}
+
+.ti-purple {
+    background: #7C3AED;
+}
+
+.ti-red {
+    background: #E11D48;
+}
+
+.ti-indigo {
+    background: #AD46FF;
+}
+
+.ti-dark {
+    background: #374151;
+}
+
+
+.ti-label {
+    font-size: 11px;
+}
+
+
+.tech-tag {
+    background: rgba(0, 0, 0, 0.06);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 12px;
+    color: #555;
+}
+
+
+/* End Technology */
+
+
+
+/* Start Testimonials */
+.testimonials{
+    background-color:#FDF9F4 ;
+}
+
+/* End Testimonials */
